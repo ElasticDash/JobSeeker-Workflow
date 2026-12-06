@@ -1,0 +1,35 @@
+[
+    {
+        "id": "example-backend",
+        "name": "Example Backend Candidate",
+        "active": true,
+        "targetTitle": "Senior Backend Engineer",
+        "city": "Seattle",
+        "state": "WA",
+        "willingToRelocate": true,
+        "workAuth": "US citizen",
+        "clearance": false,
+        "yearsTotal": 9,
+        "skills": ["Kotlin", "Go", "Kafka", "PostgreSQL", "Kubernetes"],
+        "denylist": [],
+        "profileText": "Synthetic example row. Backend engineer with microservices and workflow orchestration experience.",
+        "experience": [
+            { "title": "Senior Software Engineer", "company": "Example Co", "start": "2020-01", "end": "2025-05", "fullTime": true, "skills": ["Kotlin", "Kafka", "PostgreSQL"], "text": "Built backend microservices and api layers on kafka and postgres." },
+            { "title": "Backend Engineer", "company": "Example Two", "start": "2016-03", "end": "2019-12", "fullTime": true, "skills": ["Go", "Kubernetes"], "text": "Backend api and distributed systems in go." }
+        ]
+    },
+    {
+        "id": "example-fullstack-no-city",
+        "name": "Example Full-stack Candidate (no city)",
+        "active": true,
+        "targetTitle": "Senior Full Stack Engineer",
+        "willingToRelocate": true,
+        "workAuth": "",
+        "skills": ["Python", "TypeScript", "React", "FastAPI", "AWS"],
+        "profileText": "Synthetic example row. Full-stack engineer, no city given.",
+        "experience": [
+            { "title": "Senior Full Stack AI Engineer", "company": "Example Three", "start": "2022-11", "end": null, "fullTime": true, "skills": ["Python", "React", "FastAPI"], "text": "Full stack product features with python and react." },
+            { "title": "Software Engineer", "company": "Example Four", "start": "2018-06", "end": "2022-10", "fullTime": true, "skills": ["TypeScript", "AWS"], "text": "Full stack web applications, react, typescript, aws." }
+        ]
+    }
+]
